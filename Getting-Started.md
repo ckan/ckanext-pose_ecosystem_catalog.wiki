@@ -41,7 +41,7 @@ While browsing doesn't require an account, you'll need one to:
 ## What's Next?
 
 - [User Registration & Login](User-Login.md) - Create your account
-- [Listing Your CKAN Site](Listing-CKAN-Site.md) - Add your CKAN instance
+- [Listing Your CKAN Site](https://github.com/ckan/ckanext-pose_ecosystem_catalog/issues/new?template=submit-ckan-site.md) - Add your CKAN instance
 - [Listing Your Extension](Listing-CKAN-Extension.md) - Share your extension
 
 ## Support
