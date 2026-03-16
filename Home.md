@@ -1,31 +1,34 @@
 # CKAN Ecosystem Catalog Wiki
 
-Welcome to the CKAN Ecosystem Catalog documentation! This catalog serves as a centralized repository for CKAN instances and extensions from around the world.
+Welcome to the CKAN Ecosystem Catalog documentation. This catalog is a free, community-driven directory of CKAN-powered open data portals and extensions from around the world.
 
-## Quick Navigation
-
-### Getting Started
-- [What is CKAN Ecosystem Catalog?](#what-is-this-catalog)
-- [Getting Started Guide](Getting-Started.md)
-- [User Registration & Login](User-Login.md)
-
-### For Contributors
-- [How to List Your CKAN Site](Listing-CKAN-Site.md)
-- [How to List Your CKAN Extension](Listing-CKAN-Extension.md)
-- [Submitting via Contact Form](Contact-Form-Submission.md)
-- [Contribution Guidelines](Contribution-Guidelines.md)
-
-### For Users
-- [Browsing the Catalog](Browsing-Catalog.md)
-- [Search & Filters](Search-and-Filters.md)
-- [Understanding Site Metadata](Site-Metadata.md)
-- [Understanding Extension Details](Extension-Details.md)
-
-### Technical Documentation
-- [API Documentation](API-Documentation.md)
-- [CKAN Integration](CKAN-Integration.md)
-- [Deployment Guide](Deployment-Guide.md)
+The source code and issue tracker live on GitHub at [github.com/ckan/ckanext-ecosystem_catalog](https://github.com/ckan/ckanext-ecosystem_catalog).
 
 ---
 
-*Last updated: January 2026*
+## Documentation
+
+- [Getting Started Guide](Getting-Started.md) — Everything you need to know, from browsing to contributing
+
+---
+
+## Quick Reference
+
+| I want to… | Where to go |
+|---|---|
+| Browse sites and extensions | [Part 1 — Just Exploring](Getting-Started#part-1--just-exploring) |
+| Create an account | [Part 2 — Creating an Account](Getting-Started#part-2--creating-an-account) |
+| Add my site or extension | [Part 3 — Adding a New Listing](Getting-Started#part-3--adding-a-new-listing) |
+| Claim an existing listing | [Part 4 — Claiming an Existing Listing](Getting-Started#part-4--claiming-an-existing-listing) |
+| Edit or update my listing | [Part 5 — Updating and Curating](Getting-Started#part-5--updating-and-curating-your-listings) |
+| Auto-sync metadata via YAML | [Part 6 — ckan_ecosystem.yaml](Getting-Started#part-6--automatic-metadata-sync-with-ckan_ecosystemyaml) |
+| Report a problem | [Part 7 — Reporting an Issue](Getting-Started#part-7--reporting-an-issue) |
+
+---
+
+## Get Help
+
+- Browse this Wiki for documentation
+- Submit a question or report a bug via [GitHub Issues](https://github.com/ckan/ckanext-ecosystem_catalog/issues)
+- Use the Contact Form on the catalog website
+- Email the team directly at: [email address — add here]
