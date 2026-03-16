@@ -6,6 +6,12 @@ The source code and issue tracker live on GitHub at [github.com/ckan/ckanext-eco
 
 ---
 
+## User Flow Overview
+
+![CKAN Ecosystem Catalog — User Flow Journey](CKAN Ecosystem User Map.png)
+
+---
+
 ## Documentation
 
 - [Getting Started Guide](Getting-Started) — Everything you need to know, from browsing to contributing

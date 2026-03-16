@@ -38,6 +38,12 @@ this guide walks you through each path step by step.
 
 ---
 
+## User Flow Overview
+
+![CKAN Ecosystem Catalog — User Flow Journey](CKAN Ecosystem User Map.png)
+
+---
+
 ## Part 1 — Just Exploring
 
 No account needed. You can browse the entire catalog freely.
