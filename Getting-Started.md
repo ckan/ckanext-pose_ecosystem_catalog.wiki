@@ -40,7 +40,7 @@ this guide walks you through each path step by step.
 
 ## User Flow Overview
 
-![CKAN Ecosystem Catalog — User Flow Journey](CKAN Ecosystem User Map.png)
+![CKAN Ecosystem Catalog — User Flow Journey](CKAN%20Ecosystem%20User%20Map.png)
 
 ---
 
