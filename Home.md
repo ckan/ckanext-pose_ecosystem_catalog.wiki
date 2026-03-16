@@ -8,7 +8,7 @@ The source code and issue tracker live on GitHub at [github.com/ckan/ckanext-eco
 
 ## Documentation
 
-- [Getting Started Guide](Getting-Started.md) — Everything you need to know, from browsing to contributing
+- [Getting Started Guide](Getting-Started) — Everything you need to know, from browsing to contributing
 
 ---
 
@@ -30,5 +30,5 @@ The source code and issue tracker live on GitHub at [github.com/ckan/ckanext-eco
 
 - Browse this Wiki for documentation
 - Submit a question or report a bug via [GitHub Issues](https://github.com/ckan/ckanext-ecosystem_catalog/issues)
-- Use the Contact Form on the catalog website
-- Email the team directly at: [email address — add here]
+- Use the [Contact Form](https://ecosystem.ckan.org/contact) on the catalog website
+- Email the team directly at: abdurrahman@dathere.com

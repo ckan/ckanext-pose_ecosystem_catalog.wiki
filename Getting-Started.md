@@ -33,8 +33,8 @@ this guide walks you through each path step by step.
 
 - Browse the **Wiki on GitHub** for deeper documentation.
 - Submit a question or report a bug via the **GitHub Issues** page.
-- Use the **Contact Form** on the catalog website.
-- Email the team directly at: [email address — add here]
+- Use the [Contact Form](https://ecosystem.ckan.org/contact) on the catalog website.
+- Email the team directly at: abdurrahman@dathere.com
 
 ---
 
@@ -151,7 +151,7 @@ In your issue, include:
 
 The catalog team will review your claim. If approved, the sysadmin will add you to the relevant organisation so you can start managing the listing.
 
-> **Known Gap:** If your claim is not approved or you do not receive a response, there is currently no formal appeal or retry path. Contact the team directly via the Contact Form or email as a follow-up.
+> **Known Gap:** If your claim is not approved or you do not receive a response, there is currently no formal appeal or retry path. Contact the team directly via the [Contact Form](https://ecosystem.ckan.org/contact) or email as a follow-up.
 
 ---
 
@@ -227,7 +227,7 @@ The catalog can automatically read and sync your extension's metadata from a sim
 If you notice something wrong — an inaccurate description, an outdated listing, a missing entry, or a bug on the website — please let the team know.
 
 - Use the **Contact Form** on the catalog website — no account needed.
-- Email the team directly at: [email address — add here]
+- Email the team directly at: abdurrahman@dathere.com
 - Submit a **GitHub Issue** at [github.com/ckan/ckanext-ecosystem_catalog/issues](https://github.com/ckan/ckanext-ecosystem_catalog/issues) — requires a GitHub account.
 
 > **Note:** The catalog is in beta. Some listings may have incomplete or auto-generated metadata. Your reports help improve the quality of the catalog for everyone.
