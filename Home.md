@@ -29,6 +29,7 @@ The source code and issue tracker live on GitHub at [github.com/ckan/ckanext-eco
 | Edit or update my listing | [Part 5 — Updating and Curating](Getting-Started#part-5--updating-and-curating-your-listings) |
 | Auto-sync metadata via YAML | [Part 6 — ckan_ecosystem.yaml](Getting-Started#part-6--automatic-metadata-sync-with-ckan_ecosystemyaml) |
 | Report a problem | [Part 7 — Reporting an Issue](Getting-Started#part-7--reporting-an-issue) |
+| Show a live web page on my listing | [Part 8 — Website (Plus) view](Getting-Started#part-8--showing-a-live-web-page-on-your-listing) |
 
 ---
 

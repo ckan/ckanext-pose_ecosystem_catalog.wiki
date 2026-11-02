@@ -240,6 +240,82 @@ If you notice something wrong — an inaccurate description, an outdated listing
 
 ---
 
+## Part 8 — Showing a Live Web Page on Your Listing
+
+A site listing can show a live web page (your portal's home page, a map, a dashboard, a video) in a frame right on the resource page, with a small preview image beside it in the listing's resource list. This is done with the **Website (Plus)** view.
+
+You need to be a member of the organisation that owns the listing (see Part 3 and Part 5).
+
+### 8.1 Add the page as a resource
+
+- Open your site listing and click **Manage**.
+- Go to the **Resources** tab and click **Add new resource**.
+- Under **URL**, choose **Link** and paste the address of the page, for example `https://example.org/`.
+- Give it a **Name**, and set **Format** to `HTML`.
+- Click **Add**.
+
+> **Tip:** Uploading an image resource (a screenshot of your site) at the same time gives the listing a picture. See 8.5.
+
+### 8.2 Add the Website (Plus) view
+
+- Open the resource you just created.
+- Click **Manage**, then open the **Views** tab.
+- Click **New view** and choose **Website (Plus)**.
+- Fill in the form (see 8.3) and click **Add**.
+
+The page now appears in a frame on the resource page, with buttons underneath to open it in a new tab, go fullscreen, reload and share.
+
+### 8.3 The view form
+
+| Field | What it does |
+|---|---|
+| **Web Page url** | The page to show. Leave blank to use the resource's own URL. Only `http://` and `https://` addresses are accepted. |
+| **Security preset** | How much the framed page is allowed to do (see 8.4). |
+| **Height** | A fixed height in pixels, a share of the window, an aspect ratio such as `16/9`, or automatic. |
+| **Thumbnail in the resource list** | An image from this listing to use as the small preview (see 8.5). |
+| **Don't use the page's own preview image** | Tick to stop the catalog fetching the page's preview image. |
+| **Hide the control bar** | Removes the open, fullscreen, reload and share buttons. |
+| **Ask before loading a page from another site** | Shows a card the visitor must click before anything is loaded from the other site. |
+
+### 8.4 Security presets
+
+| Preset | Use it for |
+|---|---|
+| `strict` | Simple pages. The frame can't run scripts or submit forms. |
+| `interactive` | Most pages. Scripts, forms, popups and downloads are allowed. |
+| `external` | Third-party embeds such as video players. May not be available for every service on the catalog. |
+| `data-schematic` | A qsv Data Schematic page uploaded to the listing. |
+
+If you are unsure, start with `interactive`. Switch to `strict` if the page doesn't need scripts.
+
+### 8.5 Preview images (thumbnails)
+
+The small image beside a resource in the listing is **not** a screenshot taken of the page. It comes from the first of these that applies:
+
+1. **An image you chose.** Pick an image resource from the same listing in the **Thumbnail in the resource list** dropdown. The image can be uploaded or linked.
+2. **The page's own preview image.** When you save the view, the catalog looks for the page's `og:image` (then `twitter:image`) and keeps a small copy. Visitors never contact the other site to see it.
+3. **A service logo**, for well-known services such as YouTube.
+
+If none applies, the normal format icon is shown. The image is made when the view is saved, so save the view again after changing the page address.
+
+**Screenshot of the whole listing.** The large image on a site's page, and the image on its card in search results, is taken from a resource marked **Use as screenshot**. When adding or editing an image resource, switch on **Use as screenshot**. If none is marked, the first image resource is used.
+
+### 8.6 When the page does not show
+
+Some sites tell browsers not to display them inside another page. The frame stays blank, or the catalog shows a card instead. Nothing is wrong with your listing.
+
+- Use the **Open in new tab** button, which always works.
+- Show a page that allows framing, such as your documentation or a public dashboard built for embedding.
+- Or add a screenshot as an image resource and mark it **Use as screenshot**.
+
+### 8.7 Privacy notes
+
+- Framed pages are sandboxed and can't act as the catalog or read a visitor's catalog session.
+- Counting visits is optional and off unless the catalog administrators turn it on.
+- A browser sending **Global Privacy Control** always gets the "ask before loading" card for pages on other sites.
+
+---
+
 ## Quick Reference — Which path is right for me?
 
 | I want to… | What to do |
@@ -251,3 +327,4 @@ If you notice something wrong — an inaccurate description, an outdated listing
 | Edit or update my listing | Log in and use the Manage button on your listing (Part 5) |
 | Keep metadata in sync automatically | Add `ckan_ecosystem.yaml` to your GitHub repo (Part 6) |
 | Report a problem | Use the Contact Form, email, or submit a GitHub Issue (Part 7) |
+| Show a live web page on my listing | Add a Website (Plus) view to a resource (Part 8) |
